@@ -2,6 +2,10 @@
 
 Jeu de tower defense dans le navigateur : des ennemis suivent un chemin, vous placez des tours sur le plateau pour les arrêter avant qu'ils n'atteignent la sortie. Réalisé en TypeScript avec un `<canvas>` et [Vite](https://vite.dev).
 
+## Développement : 
+
+Ce projet a été réalisé en vibe coding : une programmation assistée par intelligence artificielle, menée de façon itérative, partie par partie. Chaque fonctionnalité (déplacement des ennemis, tours, niveaux et vagues, écran d'accueil, classement, interface) a été décrite en langage naturel, puis générée avec l'aide d'une IA(GPT-6 Luna), puis testée dans le navigateur et ajustée avant de passer à la l'étape suivante.
+
 ## Contenu du dossier
 
 | Élément | Rôle |
