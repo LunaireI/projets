@@ -1,0 +1,23 @@
+{
+    "standard": {
+        "pv": 20,
+        "speed": 100,
+        "gold": 10,
+        "couleur": "crimson",
+        "rayon": 12
+    },
+    "rapide": {
+        "pv": 10,
+        "speed": 180,
+        "gold": 15,
+        "couleur": "#facc15",
+        "rayon": 9
+    },
+    "tank": {
+        "pv": 60,
+        "speed": 55,
+        "gold": 25,
+        "couleur": "#7c3aed",
+        "rayon": 15
+    }
+}

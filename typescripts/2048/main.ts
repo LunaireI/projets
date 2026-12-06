@@ -66,23 +66,59 @@ function afficherGrille(): void {
 
 function jouerCoup(coup: coord): void {
 
-    for (let i = 0; i < NB_COl; i++) {
-        for (let j = 0; j < NB_LIG; j++) {
+    const horizontal = coup[1] != 0;
+    const directionPositive = (horizontal ? coup[1] : coup[0]) > 0;
 
-            var x = i+coup[1];
-            var y = j+coup[0];
+    for (let ligneOuColonne = 0; ligneOuColonne < NB_LIG; ligneOuColonne++) {
+        let valeurs: Number[] = [];
 
-            if (x < NB_COl && x >= 0 && y < NB_LIG && NB_LIG >= 0) {
-                
-                let tile = grille[i][j];
-
-                let tileManage = grille[x][j];
-                tileManage
+        if (horizontal) {
+            for (let j = 0; j < NB_COl; j++) {
+                valeurs.push(grille[ligneOuColonne][j]);
             }
-
+        }
+        else {
+            for (let i = 0; i < NB_LIG; i++) {
+                valeurs.push(grille[i][ligneOuColonne]);
+            }
         }
 
+        if (directionPositive) {
+            valeurs.reverse();
+        }
+
+        valeurs = valeurs.filter(valeur => valeur != 0);
+
+        for (let i = 0; i < valeurs.length - 1; i++) {
+            if (valeurs[i] == valeurs[i + 1]) {
+                valeurs[i] = Number(valeurs[i]) * 2;
+                valeurs.splice(i + 1, 1);
+            }
+        }
+
+        while (valeurs.length < NB_COl) {
+            valeurs.push(0);
+        }
+
+        if (directionPositive) {
+            valeurs.reverse();
+        }
+
+        if (horizontal) {
+            for (let j = 0; j < NB_COl; j++) {
+                grille[ligneOuColonne][j] = valeurs[j];
+            }
+        }
+        else {
+            for (let i = 0; i < NB_LIG; i++) {
+                grille[i][ligneOuColonne] = valeurs[i];
+            }
+        }
     }
+
+    move = 1;
+    placeTile();
+    afficherGrille();
 }
 
 function main() {

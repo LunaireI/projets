@@ -1,0 +1,28 @@
+{
+	"archer": {
+		"cout": 50,
+		"power": 10,
+		"delaiTir": 1,
+		"porteeCases": 1,
+		"couleur": "#8B5A2B",
+		"rayon": 12
+	},
+	"canon": {
+		"cout": 100,
+		"power": 35,
+		"delaiTir": 2,
+		"porteeCases": 2,
+		"couleur": "#64748b",
+		"rayon": 16
+	},
+	"givre": {
+		"cout": 75,
+		"power": 5,
+		"delaiTir": 1.5,
+		"porteeCases": 1,
+		"couleur": "#38bdf8",
+		"rayon": 13,
+		"ralentissement": 0.5,
+		"dureeRalentissement": 2
+	}
+}

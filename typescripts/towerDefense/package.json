@@ -1,0 +1,27 @@
+{
+  "name": "towerdefense",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/LunaireI/projets/typescript/towerdefense/#readme",
+  "bugs": {
+    "url": "https://github.com/LunaireI/projets/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LunaireI/projets.git"
+  },
+  "license": "ISC",
+  "author": "Enzo Crothers",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite"
+  },
+  "dependencies": {
+    "canvas": "^3.2.3"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}

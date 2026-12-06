@@ -1,0 +1,43 @@
+{
+    "level_1": {
+        "index": 1,
+        "nombreEnnemis": 5,
+        "vies": 500,
+        "delaiApparition": 1,
+        "toursMax": 2,
+        "orInitial": 100,
+        "typesEnnemis": [
+            "standard",
+            "rapide",
+            "tank"
+        ]
+    },
+    "level_2": {
+        "index": 2,
+        "vies": 500,
+        "toursMax": 3,
+        "orInitial": 150,
+        "vagues": [
+            {
+                "nombreEnnemis": 5,
+                "delaiApparition": 1.2,
+                "typesEnnemis": ["standard"]
+            },
+            {
+                "nombreEnnemis": 8,
+                "delaiApparition": 0.9,
+                "typesEnnemis": ["standard", "rapide"]
+            },
+            {
+                "nombreEnnemis": 10,
+                "delaiApparition": 0.7,
+                "typesEnnemis": ["rapide", "tank"]
+            },
+            {
+                "nombreEnnemis": 1,
+                "delaiApparition": 0,
+                "typesEnnemis": ["tank"]
+            }
+        ]
+    }
+}
