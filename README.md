@@ -7,6 +7,7 @@ Recueil de petits jeux et de bibliothèques de structures de données, en Python
 | Projet | Langage | Description |
 |---|---|---|
 | [Pac-Man](C/pacman/) | C | Pac-Man jouable dans le terminal |
+| [2048](typescript/2048/) | TypeScript | 2048 jouable dans le terminal |
 | [Tower Defense](typescript/towerdefense/) | TypeScript | Tower defense dans le navigateur (canvas + Vite) |
 | [Snake](python/snake/) | Python | Snake avec tableau des scores en ligne (Flask) |
 | [Space Invaders](python/space_invader/) | Python | Shoot'em up à niveaux avec ennemis et boss |
@@ -28,6 +29,7 @@ projets/
 ├── C/
 │   └── pacman/
 ├── typescript/
+│   ├── 2048/
 │   └── towerdefense/
 └── python/
     ├── snake/ (+ snakeWeb/)
